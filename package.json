@@ -1,0 +1,67 @@
+{
+  "name": "@keypo/typescript-sdk-server",
+  "version": "1.0.6",
+  "description": "Server-side SDK for Keypo with custom decrypt and proxy execute implementations",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "clean": "rimraf dist",
+    "prebuild": "npm run clean",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsc --watch",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@keypo/typescript-sdk": "^1.0.37",
+    "@lit-protocol/auth-browser": "^7.2.0",
+    "@lit-protocol/auth-helpers": "^7.2.0",
+    "@lit-protocol/constants": "^7.2.0",
+    "@lit-protocol/encryption": "^7.2.0",
+    "@lit-protocol/lit-node-client": "^7.2.0",
+    "@lit-protocol/types": "^7.2.0"
+  },
+  "peerDependencies": {
+    "ethers": "^5.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.7",
+    "@types/node-fetch": "^2.6.12",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.57.1",
+    "rimraf": "^5.0.10",
+    "typescript": "^5.8.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keypo-us/keypo-typescript-sdk-nodejs.git"
+  },
+  "keywords": [
+    "keypo",
+    "sdk",
+    "server",
+    "typescript",
+    "encryption",
+    "decryption",
+    "proxy",
+    "lit-protocol"
+  ],
+  "author": "Keypo",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/keypo-us/keypo-typescript-sdk-nodejs/issues"
+  },
+  "homepage": "https://github.com/keypo-us/keypo-typescript-sdk-nodejs#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
